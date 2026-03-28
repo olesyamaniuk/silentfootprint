@@ -17,7 +17,7 @@ document.addEventListener("DOMContentLoaded", () => {
       menuBtnRef.classList.remove("is-open");
       headerRef.classList.remove("is-open");
       navigationRef.classList.remove("is-open");
-    })
+    }),
   );
 });
 function toggleAnswer(element) {
@@ -27,10 +27,8 @@ function toggleAnswer(element) {
   answer.classList.toggle("open");
 
   if (answer.classList.contains("open")) {
-    buttonImg.src = "/img/Minus.png";
     buttonImg.classList.add("rotated");
   } else {
-    buttonImg.src = "/img/Add.png";
     buttonImg.classList.remove("rotated");
   }
 }
